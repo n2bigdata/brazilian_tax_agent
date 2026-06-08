@@ -1,0 +1,26 @@
+# Configuração do Dremio MCP Server
+# Copie para dremio-mcp.yaml e preencha com suas credenciais reais
+# NUNCA commite o arquivo dremio-mcp.yaml (já está no .gitignore)
+#
+# Para gerar este arquivo automaticamente:
+#   dremio-mcp-server config create dremioai \
+#       --uri https://dremio.sua-empresa.com \
+#       --pat SEU_PERSONAL_ACCESS_TOKEN
+
+dremio:
+  # URL do Dremio (ex: https://dremio.empresa.com ou "prod" para Dremio Cloud)
+  uri: https://dremio.sua-empresa.com
+
+  # Personal Access Token — gere em: Dremio UI > Settings > Personal Access Tokens
+  # Prefixe com @ para ler de um arquivo (ex: @/caminho/para/token.txt)
+  pat: SEU_PERSONAL_ACCESS_TOKEN
+
+  # project_id: somente para Dremio Cloud
+  # project_id: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+
+tools:
+  # Modos disponíveis: FOR_DATA_PATTERNS | FOR_SQL | FOR_DOCUMENTATION
+  server_mode: FOR_DATA_PATTERNS
+
+  # Habilita busca semântica (requer configuração adicional)
+  enable_search: false
