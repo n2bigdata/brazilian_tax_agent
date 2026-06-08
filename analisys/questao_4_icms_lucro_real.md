@@ -1,0 +1,1 @@
+Pergunta: Qual o total de ICMS pago por empresas do Lucro Real?
