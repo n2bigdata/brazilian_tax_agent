@@ -9,7 +9,7 @@ CREATE TABLE empresas (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
-CREATE TABLE notas_fiscais (
+CREATE TABLE nfes_amostra (
     id INT AUTO_INCREMENT PRIMARY KEY,
     chave_acesso VARCHAR(44) UNIQUE NOT NULL,
     numero INT NOT NULL,
@@ -56,6 +56,6 @@ CREATE TABLE impostos_nfe (
     base_calculo DECIMAL(15, 2),
     valor_imposto DECIMAL(15, 2) NOT NULL,
     
-    FOREIGN KEY (nfe_id) REFERENCES notas_fiscais(id) ON DELETE CASCADE,
+    FOREIGN KEY (nfe_id) REFERENCES nfes_amostra(id) ON DELETE CASCADE,
     INDEX idx_tipo_imposto (tipo_imposto)
 );

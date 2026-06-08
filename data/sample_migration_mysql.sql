@@ -1,8 +1,8 @@
-CREATE TABLE notas_fiscais (
-    id              INT AUTO_INCREMENT PRIMARY KEY  COMMENT 'Identificador único da nota fiscal',
+CREATE TABLE nfes_amostra (
+    id              BIGINT AUTO_INCREMENT PRIMARY KEY COMMENT 'Identificador único da nota fiscal',
     chave_acesso    VARCHAR(44) NOT NULL             COMMENT 'Chave de acesso NFe com 44 dígitos',
-    numero          INT NOT NULL                     COMMENT 'Número sequencial da nota fiscal',
-    serie           INT NOT NULL                     COMMENT 'Série da nota fiscal (001 a 999)',
+    numero          BIGINT NOT NULL                  COMMENT 'Número sequencial da nota fiscal',
+    serie           SMALLINT NOT NULL                COMMENT 'Série da nota fiscal (001 a 999)',
     tipo            ENUM('NFe','NFCe','NFSe')        COMMENT 'Tipo do documento fiscal (NFe, NFCe, NFSe)',
 	modelo			INT NOT NULL                     COMMENT 'Número do modelo da nota fiscal',
 
@@ -61,6 +61,6 @@ CREATE TABLE notas_fiscais (
 
 
 -- Adicionar comentário depois que a tabela já existe:
-ALTER TABLE notas_fiscais 
-    MODIFY COLUMN valor_total_nota DECIMAL(15,2) NOT NULL 
+ALTER TABLE nfes_amostra
+    MODIFY COLUMN valor_total_nota DECIMAL(15,2) NOT NULL
     COMMENT 'Valor total da nota (produtos + frete - desconto)';

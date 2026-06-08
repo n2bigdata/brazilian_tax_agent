@@ -19,7 +19,7 @@ Uso:
     python data/sample_import_supabase.py                         # importa o [100].csv
     python data/sample_import_supabase.py --csv "data/sample/nfes_amostra_... [100000].csv"
     python data/sample_import_supabase.py --create --truncate     # cria a tabela e limpa antes
-    python data/sample_import_supabase.py --table notas_fiscais
+    python data/sample_import_supabase.py --schema public --table nfes_amostra
 """
 
 import argparse
