@@ -13,8 +13,11 @@
 .PARAMETER CsvPath
     Caminho do CSV a importar. Padrão: amostra [100].
 
+.PARAMETER Schema
+    Schema de destino. Padrão: $env:DEFAULT_SCHEMA (do .env) ou 'public'.
+
 .PARAMETER Table
-    Tabela de destino. Padrão: notas_fiscais.
+    Tabela de destino. Padrão: $env:DEFAULT_TABLE (do .env) ou 'nfes_amostra'.
 
 .PARAMETER EnvFile
     Caminho do arquivo .env. Padrão: raiz do projeto (pasta acima de \data).
