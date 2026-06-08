@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "Dremio": {
+      "command": "/usr/local/bin/dremio-mcp-server",
+      "args": [
+        "run",
+        "--cfg", "/home/user/brazilian_tax_agent/dremio-mcp.yaml",
+        "--no-log-to-file"
+      ]
+    }
+  }
+}
