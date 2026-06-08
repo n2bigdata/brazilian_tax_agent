@@ -1,0 +1,14 @@
+{
+  "descricao": "Base de Notas Fiscais Eletrônicas Brasileiras",
+  "total_registros": 500,
+  "periodo": "2022-2024",
+  "campos": {
+    "chave_acesso":          "Chave NFe 44 dígitos",
+    "emitente_regime":       "Simples Nacional | Lucro Real | Lucro Presumido",
+    "valor_total_nota":      "Decimal(15,2) em BRL",
+    "valor_total_impostos":  "Decimal(15,2) em BRL",
+    "impostos_detalhados":   "JSON com tipo, alíquota e valor de cada imposto",
+    "status":                "Autorizada | Cancelada | Denegada | Consolidada | Pendente",
+    "consolidada":           "Boolean - indica consolidação contábil"
+  }
+}

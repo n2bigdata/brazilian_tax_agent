@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "chave_acesso": "35231212345678901234550010000123451234567890",
+    "numero": 12345,
+    "serie": 1,
+    "tipo": "NFe",
+    "emitente_cnpj": "12.345.678/0001-90",
+    "emitente_razao_social": "Tech Solutions Ltda",
+    "emitente_regime_tributario": "Lucro Real",
+    "destinatario_cnpj": "98.765.432/0001-10",
+    "destinatario_razao_social": "Comercial ABC S.A.",
+    "valor_produtos": 25000.00,
+    "valor_total_nota": 25000.00,
+    "valor_total_impostos": 6250.50,
+    "impostos_detalhados": {
+      "ICMS": {"aliquota": 18.0, "valor": 4500.00},
+      "PIS": {"aliquota": 1.65, "valor": 412.50},
+      "COFINS": {"aliquota": 7.6, "valor": 1900.00}
+    },
+    "status": "Consolidada",
+    "consolidada": true,
+    "cfop": "6102",
+    "data_emissao": "2024-01-15 10:30:00"
+  }
+]
