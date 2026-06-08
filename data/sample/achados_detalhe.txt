@@ -1,0 +1,223 @@
+
+### Tipo do documento ≠ modelo fiscal (42)
+  NF id=1: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=3: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=4: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=10: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=18: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=20: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=22: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=24: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=25: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=27: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=28: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=30: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=31: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=33: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=38: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=40: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=41: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=42: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=44: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=45: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=48: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=50: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=54: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=55: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=58: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=59: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=60: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=61: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=65: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=67: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=69: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=74: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=75: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=78: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=79: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=80: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=87: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=89: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=90: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=94: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=95: modelo 65 deveria ser NFCe, mas tipo=NFSe
+  NF id=100: modelo 65 deveria ser NFCe, mas tipo=NFSe
+
+### NFSe (serviço) tributada com ICMS (13)
+  NF id=4: Serviço (NFSe) com ICMS (imposto de mercadoria)
+  NF id=10: Serviço (NFSe) com ICMS (imposto de mercadoria)
+  NF id=20: Serviço (NFSe) com ICMS (imposto de mercadoria)
+  NF id=24: Serviço (NFSe) com ICMS (imposto de mercadoria)
+  NF id=28: Serviço (NFSe) com ICMS (imposto de mercadoria)
+  NF id=31: Serviço (NFSe) com ICMS (imposto de mercadoria)
+  NF id=42: Serviço (NFSe) com ICMS (imposto de mercadoria)
+  NF id=48: Serviço (NFSe) com ICMS (imposto de mercadoria)
+  NF id=54: Serviço (NFSe) com ICMS (imposto de mercadoria)
+  NF id=55: Serviço (NFSe) com ICMS (imposto de mercadoria)
+  NF id=58: Serviço (NFSe) com ICMS (imposto de mercadoria)
+  NF id=61: Serviço (NFSe) com ICMS (imposto de mercadoria)
+  NF id=79: Serviço (NFSe) com ICMS (imposto de mercadoria)
+
+### NFe/NFCe (mercadoria) tributada com ISS (26)
+  NF id=8: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=12: NFe (mercadoria) com ISS (imposto de serviço)
+  NF id=14: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=23: NFe (mercadoria) com ISS (imposto de serviço)
+  NF id=26: NFe (mercadoria) com ISS (imposto de serviço)
+  NF id=32: NFe (mercadoria) com ISS (imposto de serviço)
+  NF id=39: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=43: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=46: NFe (mercadoria) com ISS (imposto de serviço)
+  NF id=49: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=52: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=53: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=68: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=71: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=72: NFe (mercadoria) com ISS (imposto de serviço)
+  NF id=73: NFe (mercadoria) com ISS (imposto de serviço)
+  NF id=76: NFe (mercadoria) com ISS (imposto de serviço)
+  NF id=77: NFe (mercadoria) com ISS (imposto de serviço)
+  NF id=82: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=85: NFe (mercadoria) com ISS (imposto de serviço)
+  NF id=88: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=91: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=92: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=93: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=97: NFCe (mercadoria) com ISS (imposto de serviço)
+  NF id=99: NFCe (mercadoria) com ISS (imposto de serviço)
+
+### CFOP interno (5xxx) em operação interestadual (53)
+  NF id=1: CFOP 5102 (interno) mas AL->PI
+  NF id=5: CFOP 5102 (interno) mas AC->SP
+  NF id=10: CFOP 5405 (interno) mas RJ->CE
+  NF id=11: CFOP 5949 (interno) mas PA->RO
+  NF id=12: CFOP 5405 (interno) mas RO->SP
+  NF id=13: CFOP 5949 (interno) mas PI->RO
+  NF id=14: CFOP 5102 (interno) mas DF->RO
+  NF id=15: CFOP 5102 (interno) mas MG->PI
+  NF id=17: CFOP 5102 (interno) mas PB->SP
+  NF id=18: CFOP 5949 (interno) mas PI->SC
+  NF id=19: CFOP 5405 (interno) mas RO->PA
+  NF id=22: CFOP 5102 (interno) mas RN->PA
+  NF id=23: CFOP 5949 (interno) mas GO->ES
+  NF id=24: CFOP 5102 (interno) mas GO->PI
+  NF id=26: CFOP 5405 (interno) mas PR->PI
+  NF id=27: CFOP 5102 (interno) mas RR->RO
+  NF id=28: CFOP 5405 (interno) mas SE->AP
+  NF id=31: CFOP 5102 (interno) mas SP->PR
+  NF id=32: CFOP 5405 (interno) mas RS->PB
+  NF id=33: CFOP 5102 (interno) mas SE->PR
+  NF id=36: CFOP 5405 (interno) mas RJ->PR
+  NF id=37: CFOP 5102 (interno) mas PI->PR
+  NF id=38: CFOP 5405 (interno) mas TO->MS
+  NF id=43: CFOP 5405 (interno) mas AP->DF
+  NF id=45: CFOP 5102 (interno) mas RO->RN
+  NF id=47: CFOP 5949 (interno) mas SP->AM
+  NF id=50: CFOP 5405 (interno) mas PB->PE
+  NF id=51: CFOP 5949 (interno) mas ES->SE
+  NF id=54: CFOP 5405 (interno) mas BA->MG
+  NF id=55: CFOP 5949 (interno) mas RO->PR
+  NF id=59: CFOP 5102 (interno) mas RJ->RR
+  NF id=61: CFOP 5949 (interno) mas RS->SC
+  NF id=62: CFOP 5102 (interno) mas PE->AC
+  NF id=63: CFOP 5405 (interno) mas PE->AP
+  NF id=66: CFOP 5949 (interno) mas PI->BA
+  NF id=67: CFOP 5102 (interno) mas PA->AP
+  NF id=68: CFOP 5102 (interno) mas RO->SP
+  NF id=71: CFOP 5405 (interno) mas ES->PB
+  NF id=74: CFOP 5102 (interno) mas BA->MA
+  NF id=77: CFOP 5405 (interno) mas AM->SE
+  NF id=79: CFOP 5405 (interno) mas PB->MS
+  NF id=82: CFOP 5949 (interno) mas GO->RR
+  NF id=83: CFOP 5405 (interno) mas ES->MG
+  NF id=86: CFOP 5949 (interno) mas PB->PR
+  NF id=87: CFOP 5102 (interno) mas MT->MS
+  NF id=88: CFOP 5405 (interno) mas ES->MT
+  NF id=90: CFOP 5949 (interno) mas SE->AM
+  NF id=92: CFOP 5102 (interno) mas GO->SE
+  NF id=93: CFOP 5102 (interno) mas MG->AC
+  NF id=95: CFOP 5102 (interno) mas AC->AP
+  NF id=97: CFOP 5102 (interno) mas ES->PA
+  NF id=98: CFOP 5949 (interno) mas SE->AP
+  NF id=100: CFOP 5405 (interno) mas RS->PR
+
+### CFOP interestadual (6xxx) em operação interna (4)
+  NF id=21: CFOP 6108 (interestadual) mas RJ->RJ
+  NF id=29: CFOP 6102 (interestadual) mas TO->TO
+  NF id=75: CFOP 6102 (interestadual) mas AP->AP
+  NF id=94: CFOP 6102 (interestadual) mas RJ->RJ
+
+### Devolução com CFOP de saída (10)
+  NF id=1: Natureza 'Devolução de mercadoria' com CFOP de saída 5102 (Venda dentro do estado)
+  NF id=2: Natureza 'Devolução de mercadoria' com CFOP de saída 6108 (Venda de mercadoria adquirida ou recebida de terceiros destinada a não contribuinte)
+  NF id=13: Natureza 'Devolução de mercadoria' com CFOP de saída 5949 (Outra saída de mercadoria ou prestação de serviço não especificado)
+  NF id=19: Natureza 'Devolução de mercadoria' com CFOP de saída 5405 (Venda de produção do estabelecimento em operação com produto sujeito ao regime de substituição tributária)
+  NF id=43: Natureza 'Devolução de mercadoria' com CFOP de saída 5405 (Venda de produção do estabelecimento em operação com produto sujeito ao regime de substituição tributária)
+  NF id=47: Natureza 'Devolução de mercadoria' com CFOP de saída 5949 (Outra saída de mercadoria ou prestação de serviço não especificado)
+  NF id=52: Natureza 'Devolução de mercadoria' com CFOP de saída 6102 (Venda fora do estado)
+  NF id=61: Natureza 'Devolução de mercadoria' com CFOP de saída 5949 (Outra saída de mercadoria ou prestação de serviço não especificado)
+  NF id=76: Natureza 'Devolução de mercadoria' com CFOP de saída 6102 (Venda fora do estado)
+  NF id=82: Natureza 'Devolução de mercadoria' com CFOP de saída 5949 (Outra saída de mercadoria ou prestação de serviço não especificado)
+
+### Nota Cancelada/Rejeitada/Denegada com imposto (61)
+  NF id=1: Status Cancelada com imposto R$43876.71
+  NF id=2: Status Rejeitada com imposto R$25375.26
+  NF id=4: Status Cancelada com imposto R$10431.58
+  NF id=7: Status Rejeitada com imposto R$3485.37
+  NF id=10: Status Rejeitada com imposto R$5027.97
+  NF id=11: Status Denegada com imposto R$2775.65
+  NF id=14: Status Rejeitada com imposto R$709.35
+  NF id=15: Status Rejeitada com imposto R$8316.67
+  NF id=16: Status Rejeitada com imposto R$21403.43
+  NF id=18: Status Rejeitada com imposto R$6213.92
+  NF id=20: Status Denegada com imposto R$32061.33
+  NF id=21: Status Denegada com imposto R$8536.99
+  NF id=22: Status Rejeitada com imposto R$8991.71
+  NF id=24: Status Rejeitada com imposto R$6443.75
+  NF id=25: Status Cancelada com imposto R$26899.69
+  NF id=28: Status Cancelada com imposto R$25533.77
+  NF id=29: Status Rejeitada com imposto R$5195.65
+  NF id=30: Status Rejeitada com imposto R$9170.92
+  NF id=31: Status Denegada com imposto R$50266.18
+  NF id=33: Status Cancelada com imposto R$15157.75
+  NF id=34: Status Rejeitada com imposto R$20376.83
+  NF id=36: Status Cancelada com imposto R$1374.91
+  NF id=38: Status Rejeitada com imposto R$6934.16
+  NF id=39: Status Denegada com imposto R$28779.41
+  NF id=41: Status Denegada com imposto R$4698.16
+  NF id=42: Status Cancelada com imposto R$45741.55
+  NF id=45: Status Cancelada com imposto R$18532.22
+  NF id=46: Status Rejeitada com imposto R$18812.04
+  NF id=49: Status Cancelada com imposto R$22412.99
+  NF id=50: Status Rejeitada com imposto R$3238.2
+  NF id=52: Status Rejeitada com imposto R$3071.92
+  NF id=54: Status Cancelada com imposto R$35682.96
+  NF id=55: Status Rejeitada com imposto R$45078.67
+  NF id=56: Status Cancelada com imposto R$16580.66
+  NF id=57: Status Cancelada com imposto R$7128.66
+  NF id=58: Status Cancelada com imposto R$59374.13
+  NF id=60: Status Cancelada com imposto R$19987.88
+  NF id=61: Status Cancelada com imposto R$19161.72
+  NF id=63: Status Rejeitada com imposto R$12188.43
+  NF id=68: Status Rejeitada com imposto R$20191.11
+  NF id=69: Status Cancelada com imposto R$5958.69
+  NF id=70: Status Cancelada com imposto R$11618.28
+  NF id=74: Status Rejeitada com imposto R$7567.44
+  NF id=75: Status Cancelada com imposto R$4307.54
+  NF id=77: Status Rejeitada com imposto R$28.1
+  NF id=79: Status Denegada com imposto R$15361.72
+  NF id=80: Status Denegada com imposto R$8789.29
+  NF id=81: Status Rejeitada com imposto R$21037.26
+  NF id=82: Status Denegada com imposto R$41932.45
+  NF id=84: Status Cancelada com imposto R$3992.84
+  NF id=86: Status Rejeitada com imposto R$9084.29
+  NF id=87: Status Denegada com imposto R$10140.12
+  NF id=88: Status Rejeitada com imposto R$42472.75
+  NF id=90: Status Denegada com imposto R$4582.28
+  NF id=91: Status Cancelada com imposto R$23245.28
+  NF id=92: Status Cancelada com imposto R$42753.26
+  NF id=93: Status Rejeitada com imposto R$15407.44
+  NF id=95: Status Cancelada com imposto R$338.6
+  NF id=96: Status Rejeitada com imposto R$3492.68
+  NF id=97: Status Rejeitada com imposto R$7040.67
+  NF id=98: Status Cancelada com imposto R$25744.81
